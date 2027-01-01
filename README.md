@@ -8,7 +8,7 @@
 
 <p>
 <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-3F2A44?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-3F2A44?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/mohamed-algobari-a539703a9/"><img src="https://img.shields.io/badge/LinkedIn-3F2A44?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-3F2A44?style=for-the-badge" alt="Email" /></a>
 </p>
 
